@@ -12,11 +12,13 @@
 * beta: regularizer on user removal cost
 * q: column vector of user removal cost
 
-** OUTPUT:
+## OUTPUT:
 * r: a score vector of removal recommendation for each user
 * k: algorithm iteration 
 
 ## function [task]=latency2request(Lavg_steady,a,b,c,intercept,task_critical)
+
+* Purpose: input observed latency and infer tasks handled by servers through a specified latency-request function
 * Lavg: latency matrix [Lavg]_ij : Latency of user i at server j
 * a,b,c,intercept,task_critical parameters for latency-request function. See CCS paper for detail
 
